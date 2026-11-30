@@ -34,8 +34,8 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'vendorid' => ['type' => 'string', 'required' => true, 'minLength' => 4, 'maxLength' => 4],
-        'productid' => ['type' => 'string', 'required' => false, 'minLength' => 4, 'maxLength' => 4]
+        'vendorid' => ['type' => 'string', 'required' => true, 'minLength' => 1, 'maxLength' => 40],
+        'productid' => ['type' => 'string', 'required' => false, 'minLength' => 1, 'maxLength' => 40]
     ];
 
     /**
