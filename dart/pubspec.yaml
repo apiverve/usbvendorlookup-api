@@ -1,0 +1,16 @@
+name: apiverve_usbvendorlookup
+description: "USB Vendor Lookup allows you to identify USB device manufacturers and products by their vendor ID and product ID. It uses the Linux USB ID Repository, which contains thousands of USB vendor and product identifiers."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/usbvendorlookup?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/usbvendorlookup-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
