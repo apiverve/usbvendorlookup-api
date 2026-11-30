@@ -67,8 +67,8 @@ namespace APIVerve.API.USBVendorLookup
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "vendorid", new ValidationRule { Type = "string", Required = true, MinLength = 4, MaxLength = 4 } },
-            { "productid", new ValidationRule { Type = "string", Required = false, MinLength = 4, MaxLength = 4 } }
+            { "vendorid", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 40 } },
+            { "productid", new ValidationRule { Type = "string", Required = false, MinLength = 1, MaxLength = 40 } }
         };
 
         /// <summary>Format validation patterns</summary>
