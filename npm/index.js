@@ -30,7 +30,7 @@ class usbvendorlookupWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/usbvendorlookup';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"vendorid":{"type":"string","required":true,"minLength":4,"maxLength":4},"productid":{"type":"string","required":false,"minLength":4,"maxLength":4}};
+        this.validationRules = {"vendorid":{"type":"string","required":true,"minLength":1,"maxLength":40},"productid":{"type":"string","required":false,"minLength":1,"maxLength":40}};
     }
 
     /**
